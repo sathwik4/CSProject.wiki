@@ -82,7 +82,7 @@ From the image of the food captured , we determine the classifier of food (such 
 </li>
 </ol>
 
-<p>Sprint 3 Presentation</p>
+<p>Sprint 4 Presentation</p>
 <ol>
 <li>
 
