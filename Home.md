@@ -64,6 +64,7 @@ From the image of the food captured , we determine the classifier of food (such 
 
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
+
 <p>Sprint 2 Presentation</p>
 <ol>
 <li>
