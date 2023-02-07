@@ -68,7 +68,6 @@ From the image of the food captured , we determine the classifier of food (such 
 <p>Sprint 2 Presentation</p>
 <ol>
 <li>
-
 <br> <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT%20.pptx">View Deliverable 2 Presentation Slides as PDF</a>
 <br><a href="[https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 2 Presentation Video(https://www.youtube.com/watch?v=MFcFboDFfes</a>
 </li>
@@ -77,7 +76,6 @@ From the image of the food captured , we determine the classifier of food (such 
 <p>Sprint 3 Presentation</p>
 <ol>
 <li>
-
 <br> <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx">View Deliverable 3 Presentation Slides</a>
 <br><a href="[[https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow](https://www.youtube.com/watch?v=6wCMW3S-w6Q)">Watch Deliverable 3 Presentation Video(https://www.youtube.com/watch?v=MFcFboDFfes</a>
 </li>
@@ -86,7 +84,6 @@ From the image of the food captured , we determine the classifier of food (such 
 <p>Sprint 4 Presentation</p>
 <ol>
 <li>
-
 <br> <a href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx">View Deliverable 4 Presentation Slides</a>
 <br><a href="[https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx" rel="nofollow">Watch Deliverable 4 Presentation Video(https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx)</a>
 </li>
