@@ -92,6 +92,7 @@ From the image of the food captured , we determine the classifier of food (such 
 <ol>
 <li>
 <br> <a href="https://github.com/DhariniMansi/CS691/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx">View Deliverable 5 Presentation Slides as PDF</a>
+<br><a href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20Eating%20PPT%20(1).pdf">View Deliverable 5 Presentation Slides as PPT</a>
 <br><a href="[https://github.com/DhariniMansi/CS691/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx" rel="nofollow">Watch Deliverable 2 Presentation Video(https://www.youtube.com/watch?v=MFcFboDFfes</a>
 </li>
 </ol>
