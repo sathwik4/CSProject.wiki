@@ -1,5 +1,6 @@
 <h1 align="left">Project description</h1>
-<p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-intolerance, lactose-intolerance ,vegan-non vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to choose food that fits your lifestyle.</p>
+<p>We want to provide a digital health and wellness web application designed to help users shed the pounds and get active, Nutrition Tracker, Water Tracker, Workout and Weight Tracker. Operating on a freemium model, the platform offers users the opportunity to monitor and track their daily calorie intake, get personalized advice from a team of professionally qualified nutritionists and fitness experts and suggest proper diet flow to the user.
+Using deep learning techniques, we are trying to implement all these features into our application.</p>
 
 <h1 align="left">Problem statement</h1>
 <p>
