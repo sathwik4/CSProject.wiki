@@ -89,13 +89,11 @@ From the image of the food captured , we determine the classifier of food (such 
 <h2>CS692 - Spring 2023 Deliverables</h2>
 
 <p>Sprint 5 Presentation</p>
-<ol>
 <li>
-<br> <a href="https://github.com/DhariniMansi/CS691/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx">View Deliverable 5 Presentation Slides as PPT</a>
-<br><a href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20Eating%20PPT%20(1).pdf">View Deliverable 5 Presentation Slides as PDF</a>
-<br><a href="[https://github.com/DhariniMansi/CS691/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx" rel="nofollow">Watch Deliverable 2 Presentation Video(https://www.youtube.com/watch?v=MFcFboDFfes</a>
+<a href="https://youtu.be/YrfUUPa4blA" rel="nofollow">Watch Deliverable 5 Presentation Video</a>
+<br>5.1  <a href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205.pdf">View Deliverable 5 Presentation Slides as PDF</a>
+<br>5.2  <a id="user-content-raw-url" href="https://github.com/htmw/HMS/blob/main/TeamPictures/Sprint%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 </li>
-</ol>
 
 
 
