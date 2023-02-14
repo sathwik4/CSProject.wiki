@@ -79,7 +79,7 @@ From the image of the food captured , we determine the classifier of food (such 
 <p>Sprint 4 Presentation</p>
 
 <li>
-<a href="[https://youtu.be/YrfUUPa4blA" rel="nofollow](https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx)">Watch Deliverable 4 Presentation Video</a>
+<a href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx">Watch Deliverable 4 Presentation Video</a>
 <br> <a id="user-content-raw-url" href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 </li>
 
