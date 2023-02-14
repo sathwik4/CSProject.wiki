@@ -96,6 +96,7 @@ From the image of the food captured , we determine the classifier of food (such 
 
 <p>Sprint 5 Presentation</p>
 <li><br> <a href="https://github.com/DhariniMansi/CS691/blob/main/Project692.pptx">View Deliverable 5 Presentation Slides as PPT</a>
+<br> <a id="user-content-raw-url" href="https://github.com/sathwik4/sathwik/blob/main/Project692.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
 </li>
 
 
