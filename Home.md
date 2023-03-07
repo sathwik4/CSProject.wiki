@@ -60,11 +60,7 @@ From the image of the food captured , we determine the classifier of food (such 
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr4.png">Persona4</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr5.png">Persona5</a>
 
-
-
-<h2>Retrospective</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro1.png">Retrospective1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro2.png">Retrospective2</a>
+**
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
 
